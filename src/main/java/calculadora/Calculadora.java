@@ -2,25 +2,40 @@ package calculadora;
 
 public class Calculadora {
 
+    public static final String ERRO_DIVISAO_ZERO = "Erro: nao e possivel dividir por zero";
+    public static final String ERRO_OPERACAO_INVALIDA = "Erro: operacao invalida";
+
     public double calc(int a, int b, String op) {
-        double r = 0;
-
-        if (op.equals("+")) {
-            r = a + b;
-        } else if (op.equals("-")) {
-            r = a - b;
-        } else if (op.equals("*")) {
-            r = a * b;
-        } else if (op.equals("/")) {
-            if (b == 0) {
-                throw new ArithmeticException("Erro: nao e possivel dividir por zero");
-            } else {
-                r = (double) a / b;
-            }
-        } else {
-            throw new IllegalArgumentException("Erro: operacao invalida");
+        switch (op) {
+            case "+":
+                return somar(a, b);
+            case "-":
+                return subtrair(a, b);
+            case "*":
+                return multiplicar(a, b);
+            case "/":
+                return dividir(a, b);
+            default:
+                throw new IllegalArgumentException(ERRO_OPERACAO_INVALIDA);
         }
+    }
 
-        return r;
+    public double somar(int num1, int num2) {
+        return num1 + num2;
+    }
+
+    public double subtrair(int num1, int num2) {
+        return num1 - num2;
+    }
+
+    public double multiplicar(int num1, int num2) {
+        return num1 * num2;
+    }
+
+    public double dividir(int num1, int num2) {
+        if (num2 == 0) {
+            throw new ArithmeticException(ERRO_DIVISAO_ZERO);
+        }
+        return (double) num1 / num2;
     }
 }
