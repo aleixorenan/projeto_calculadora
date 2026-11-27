@@ -12,7 +12,13 @@ public class Calculadora {
         } else if (op.equals("*")) {
             r = a * b;
         } else if (op.equals("/")) {
-            r = (double) a / b;
+            if (b == 0) {
+                throw new ArithmeticException("Erro: nao e possivel dividir por zero");
+            } else {
+                r = (double) a / b;
+            }
+        } else {
+            throw new IllegalArgumentException("Erro: operacao invalida");
         }
 
         return r;
