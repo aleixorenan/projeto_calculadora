@@ -1,12 +1,11 @@
 # Projeto Calculadora
 
 **Aluno:** Renan Jorge Aleixo
-**RA:** [SEU RA]
-**Turma:** AS023TSN1 - ADS Facens
+**RA:** 251219
 
 ## Descrição do projeto
 
-Calculadora em Java feita para a atividade de Testes Funcionais, Refatoração e Documentação de Software. Na atividade, a gente faz o papel de desenvolvedor júnior da startup FinançApp, que precisa de um módulo de cálculos básicos para usar no app de finanças pessoais (orçamento mensal, divisão de despesas, etc).
+Calculadora em Java feita para a atividade. A gente faz o papel de desenvolvedor júnior da startup FinançApp, que precisa de um módulo de cálculos básicos para usar no app de finanças pessoais (orçamento mensal, divisão de despesas, etc).
 
 O projeto tem 3 classes no pacote `calculadora`:
 
@@ -24,7 +23,7 @@ Praticar o que foi visto em aula sobre qualidade de software: testes unitários,
 - Maven
 - JUnit 5
 - JavaDoc
-- NetBeans
+- Vscode
 - Git e GitHub
 
 ## Operações
@@ -100,4 +99,4 @@ As classes, métodos e atributos têm comentários JavaDoc com `@author`, `@vers
 
 ## Link do repositório
 
-https://github.com/SEU-USUARIO/projeto_calculadora
+https://github.com/aleixorenan/projeto_calculadora
